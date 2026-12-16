@@ -13,6 +13,12 @@ Latest layout decision (2026-09-28): visible sections and navigation run Researc
 interests, News, Education, Works, Research projects after the introduction.
 Section contents and hidden Hobbies are unchanged.
 
+Latest content decision (2026-12-16): the Research interests prose states
+the owner's two research questions (uncertainty and unverifiable assumptions), so
+it no longer repeats the CV paragraph word for word. Keywords match the CV's
+seven, including Sensitivity Analysis. Academic service is a single line under
+Works until it has enough entries for a section (rule 3).
+
 This document is the design authority for the public Jekyll site. Every rule
 below is derived from the thesis in the next section, or from the survey of
 comparable sites recorded further down. A rule with no derivation does not

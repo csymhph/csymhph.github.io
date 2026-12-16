@@ -38,7 +38,7 @@ permalink: /
 <section class="band" id="research-interests" aria-labelledby="research-interests-title">
   <div class="shell">
     <h2 id="research-interests-title">Research interests</h2>
-    <p>My research interests lie in causal inference and uncertainty quantification for reliable decision-making. I am particularly interested in clarifying the assumptions under which causal conclusions are justified, characterizing uncertainty in causal estimates and predictions, and determining when the available evidence supports action, deferral, or further information. Ultimately, I aim to help bridge the gap between theory and real-world applications in domains such as epidemiology, finance, and public policy.</p>
+    <p>My research interests lie in causal inference and uncertainty quantification for reliable decision-making. I focus on two questions: how uncertain a causal estimate is, and how much it rests on assumptions that the data alone cannot verify, such as the absence of unmeasured confounding. I approach the first through conformal prediction and the second through sensitivity analysis. Ultimately, I aim to help bridge the gap between theory and real-world applications in domains such as epidemiology, finance, and public policy.</p>
     <p>Keywords: {{ site.research_interests | join: ', ' | escape }}</p>
   </div>
 </section>
@@ -97,14 +97,14 @@ permalink: /
         <span class="record-date">NeurIPS 2026</span>
         <div class="record-copy">
           <h3>Decomposing Conformal Uncertainty: Calibration- and Instance-Driven Feature Attribution</h3>
-          <p><strong>Sangyeon Cho</strong>*, Minyoung Cho*, Jungsoo Kim*, Sujeong Oh, and Sanghack Lee† · In <em>Advances in Neural Information Processing Systems (NeurIPS 2026)</em> (to appear)</p>
+          <p><strong>Sangyeon Cho</strong>*, Minyoung Cho*, Jungsoo Kim*, Sujeong Oh, and Sanghack Lee† · In <em>Advances in Neural Information Processing Systems (NeurIPS 2026)</em></p>
         </div>
       </li>
       <li class="record">
         <span class="record-date">ICML 2026 (WS)</span>
         <div class="record-copy">
           <h3>A Tale of Two Uncertainties: Global–Local Attribution for Conformal Prediction</h3>
-          <p><strong>Sangyeon Cho</strong>*, Minyoung Cho*, Jungsoo Kim*, and Sanghack Lee† · 2nd Workshop on Epistemic Intelligence in Machine Learning (EIML), non-archival · Spotlight talk</p>
+          <p><strong>Sangyeon Cho</strong>*, Minyoung Cho*, Jungsoo Kim*, Sujeong Oh, and Sanghack Lee† · 2nd Workshop on Epistemic Intelligence in Machine Learning (EIML), non-archival · Spotlight talk</p>
         </div>
       </li>
       <li class="record">
@@ -130,6 +130,7 @@ permalink: /
       </li>
     </ol>
     <p class="note">* Equal contribution. † Corresponding author.</p>
+    <p class="note">Academic service: Reviewer, Conference on Neural Information Processing Systems (NeurIPS), 2026</p>
   </div>
 </section>
 
@@ -165,6 +166,14 @@ permalink: /
           <h3>Metabolomic Big Data Analysis</h3>
           <p>Ministry of Food and Drug Safety</p>
           <p>Analyzed Korean cohort multi-omics data using causal inference, uncertainty quantification, and explainability, contributing to a co-first-authored paper on decomposing conformal uncertainty.</p>
+        </div>
+      </li>
+      <li class="record">
+        <span class="record-date">2023–2024</span>
+        <div class="record-copy">
+          <h3>Causal Structure and Effect Analysis of South Korea’s Low Birth Rate Policy Based on Structural Causal Models</h3>
+          <p>Undergraduate research, Causality Lab</p>
+          <p>Excellence Award, Research Idea Track, 2024 Center for Social value Enhancement Studies Competition</p>
         </div>
       </li>
     </ol>
