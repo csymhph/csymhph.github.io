@@ -97,7 +97,7 @@ permalink: /
         <span class="record-date">NeurIPS 2026</span>
         <div class="record-copy">
           <h3>Decomposing Conformal Uncertainty: Calibration- and Instance-Driven Feature Attribution</h3>
-          <p><strong>Sangyeon Cho</strong>*, Minyoung Cho*, Jungsoo Kim*, Sujeong Oh, and Sanghack Lee† · In <em>Advances in Neural Information Processing Systems (NeurIPS 2026)</em></p>
+          <p><strong>Sangyeon Cho</strong>*, Minyoung Cho*, Jungsoo Kim*, Sujeong Oh, and Sanghack Lee† · In <em>Advances in Neural Information Processing Systems (NeurIPS 2026)</em> · <a href="https://openreview.net/forum?id=lZavBaxJ68">[OpenReview]</a></p>
         </div>
       </li>
       <li class="record">

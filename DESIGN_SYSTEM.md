@@ -201,7 +201,9 @@ Contact and profile links, decided by the owner on 2026-08-21:
 - No buttons anywhere. That leaves the theme toggle as the only control whose
   boundary is its sole indicator — so `--border-control` still matters, for that
   one case.
-- **CV and LinkedIn are the only two links the site will carry.** They are part
+- **CV and LinkedIn are the only two profile links the site will carry.** Verified
+  paper links in Works are separate: the owner added `[OpenReview]` to the
+  NeurIPS 2026 entry on 2026-12-16, styled like `[CV]`. CV and LinkedIn are part
   of the intended design and belong in any mockup; on the live site each appears
   once its target exists, per rule 5.
 - **Google Scholar and GitHub are deliberately not used.** Recorded against the
