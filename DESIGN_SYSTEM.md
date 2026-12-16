@@ -219,7 +219,9 @@ appears in the heading; see rule 9.
 ### 8. Normal web behavior
 
 - Global navigation is visible, conventional, and shallow. Descriptive link
-  labels only. Links open in the same tab.
+  labels only. In-page navigation stays in the same tab; every external link and
+  the CV open in a new tab with `target="_blank" rel="noopener"` (owner
+  decision, 2026-12-17).
 - Links look interactive in more than one state and are distinguishable without
   relying on color alone.
 - Semantic headings in document order, lists for collections, native links and

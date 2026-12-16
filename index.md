@@ -9,10 +9,10 @@ permalink: /
       <h1 id="intro-title">{{ site.title | escape }}</h1>
       <p class="role">
         I am a Ph.D. student in Data Science at
-        <a href="https://gsds.snu.ac.kr/">Seoul National University</a> (SNU), advised by
-        <a href="https://www.sanghacklee.me/">Prof. Sanghack Lee</a> in the Causality Lab.
+        <a href="https://gsds.snu.ac.kr/" target="_blank" rel="noopener">Seoul National University</a> (SNU), advised by
+        <a href="https://www.sanghacklee.me/" target="_blank" rel="noopener">Prof. Sanghack Lee</a> in the Causality Lab.
         I received my master’s degree in Data Science and my bachelor’s degree in Economics from SNU.
-        {% if site.cv_url and site.cv_url != empty %}<a href="{{ site.cv_url | escape }}">[CV]</a>{% endif %}
+        {% if site.cv_url and site.cv_url != empty %}<a href="{{ site.cv_url | escape }}" target="_blank" rel="noopener">[CV]</a>{% endif %}
       </p>
       <p class="contact">
         <span class="contact-label">Contact</span>
@@ -20,7 +20,7 @@ permalink: /
         <span class="contact-email">{{ site.academic_email | escape }}</span>
         {% if site.linkedin_url and site.linkedin_url != empty %}
         <span class="contact-links">
-          {% if site.linkedin_url and site.linkedin_url != empty %}<a href="{{ site.linkedin_url | escape }}" aria-label="LinkedIn profile"><svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="{{ '/assets/minima-social-icons.svg#linkedin' | relative_url }}"></use></svg></a>{% endif %}
+          {% if site.linkedin_url and site.linkedin_url != empty %}<a href="{{ site.linkedin_url | escape }}" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="{{ '/assets/minima-social-icons.svg#linkedin' | relative_url }}"></use></svg></a>{% endif %}
         </span>
         {% endif %}
       </p>
@@ -97,7 +97,7 @@ permalink: /
         <span class="record-date">NeurIPS 2026</span>
         <div class="record-copy">
           <h3>Decomposing Conformal Uncertainty: Calibration- and Instance-Driven Feature Attribution</h3>
-          <p><strong>Sangyeon Cho</strong>*, Minyoung Cho*, Jungsoo Kim*, Sujeong Oh, and Sanghack Lee† · In <em>Advances in Neural Information Processing Systems (NeurIPS 2026)</em> · <a href="https://openreview.net/forum?id=lZavBaxJ68">[OpenReview]</a></p>
+          <p><strong>Sangyeon Cho</strong>*, Minyoung Cho*, Jungsoo Kim*, Sujeong Oh, and Sanghack Lee† · In <em>Advances in Neural Information Processing Systems (NeurIPS 2026)</em> · <a href="https://openreview.net/forum?id=lZavBaxJ68" target="_blank" rel="noopener">[OpenReview]</a></p>
         </div>
       </li>
       <li class="record">
